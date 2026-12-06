@@ -1,0 +1,584 @@
+[
+  {
+    "id": "collections.outman.covers",
+    "title": "Outman Covers",
+    "showAllTab": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "pinToTop": false,
+    "focusGlowEnabled": true,
+    "folders": [
+      {
+        "id": "folder-action",
+        "title": "Action",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/action-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.genres.action",
+            "type": "movie"
+          },
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.genres.adventure",
+            "type": "movie"
+          },
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.genres.action-adventure",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-adventure",
+        "title": "Adventure",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/Adventure.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.genres.adventure",
+            "type": "movie"
+          },
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.genres.action-adventure",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-sports",
+        "title": "Sports",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/sports-v2-landscape.png",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-prime-movies",
+        "title": "Prime Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/amazon-prime-movies-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming.prime-video",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-prime-shows",
+        "title": "Prime Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/amazon-prime-shows-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.streaming.prime-video",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-bbc-shows",
+        "title": "BBC Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/bbc-shows-landscape.png",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-crime-movies",
+        "title": "Crime Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/crime-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.genres.crime",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-crime-shows",
+        "title": "Crime Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/crime-shows-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.genres.crime",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-hbo-shows",
+        "title": "HBO Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/hbo-shows-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.streaming.hbo-max",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-horror-movies",
+        "title": "Horror Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/horror-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.genres.horror",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-horror-shows",
+        "title": "Horror Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/horror-shows-landscape.png",
+        "catalogSources": []
+      },
+      {
+        "id": "folder-hulu-movies",
+        "title": "Hulu Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/hulu-movies-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming.hulu",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-hulu-shows",
+        "title": "Hulu Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/hulu-shows-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.streaming.hulu",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-latest-blu-ray",
+        "title": "Latest Blu-ray",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/latest-blu-ray-releases-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.trending",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-netflix-movies",
+        "title": "Netflix Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/netflix-movies-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming.netflix",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-netflix-movies-2",
+        "title": "Netflix Movies 2",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/netflix-movies-landscape%20%281%29.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming.netflix",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-netflix-shows",
+        "title": "Netflix Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/netflix-shows-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.streaming.netflix",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-netflix-shows-2",
+        "title": "Netflix Shows 2",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/netflix-shows-landscape%20%281%29.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.streaming.netflix",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-paramount-movies",
+        "title": "Paramount Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/paramount-movies-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming.paramount-plus",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-paramount-shows",
+        "title": "Paramount Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/paramount-shows-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.streaming.paramount-plus",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-peacock-movies",
+        "title": "Peacock Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/peacock-movies-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming.peacock",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-peacock-shows",
+        "title": "Peacock Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/peacock-shows-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.streaming.peacock",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-prime-movies-2",
+        "title": "Prime Movies 2",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/prime-movies-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.streaming.prime-video",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-prime-shows-2",
+        "title": "Prime Shows 2",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/prime-shows-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.streaming.prime-video",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-sci-fi-movies",
+        "title": "Sci-Fi Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/sci-fi-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.genres.science-fiction",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-sci-fi-shows",
+        "title": "Sci-Fi Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/sci-fi-shows-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.genres.sci-fi-fantasy",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-thriller-movies",
+        "title": "Thriller Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/thriller-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.genres.thriller",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-1990s-movies",
+        "title": "1990s Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/top-1990s-movies-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.decades.1990s",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-2000s-movies",
+        "title": "2000s Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/top-2000s-movies-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.decades.2000s",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-2010s-movies",
+        "title": "2010s Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/top-2010s-movies-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.decades.2010s",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-2020s-movies",
+        "title": "2020s Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/top-2020s-movies-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.decades.2020s",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-classic-movies",
+        "title": "Classic Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/top-classics-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.decades.1950s",
+            "type": "movie"
+          },
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.decades.1960s",
+            "type": "movie"
+          },
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.decades.1970s",
+            "type": "movie"
+          },
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.decades.1980s",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-documentary-movies",
+        "title": "Documentary Movies",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/top-documentary-movies-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.genres.documentary",
+            "type": "movie"
+          }
+        ]
+      },
+      {
+        "id": "folder-documentary-shows",
+        "title": "Documentary Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/top-documentary-shows-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.genres.documentary",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-nature-shows",
+        "title": "Nature Shows",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/top-nature-shows-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.genres.documentary",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-reality-tv",
+        "title": "Reality TV",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/top-reality-tv-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.genres.reality",
+            "type": "series"
+          }
+        ]
+      },
+      {
+        "id": "folder-war",
+        "title": "War",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "coverImageUrl": "https://raw.githubusercontent.com/OutmanOM/nuvio-covers/main/war-landscape.png",
+        "catalogSources": [
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.movie.genres.war",
+            "type": "movie"
+          },
+          {
+            "addonId": "aio-metadata",
+            "catalogId": "tmdb.discover.series.genres.war-politics",
+            "type": "series"
+          }
+        ]
+      }
+    ]
+  }
+]
